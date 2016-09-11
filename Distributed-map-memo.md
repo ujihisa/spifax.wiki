@@ -8,3 +8,4 @@
 | 最後の教室 | [リンク](http://world-minecraft.com/archives/1059988302.html) | 1.9以上 | 対応 | 時間: 1時間以上 |
 | 暇潰し用の大迷宮 | [リンク](http://world-minecraft.com/archives/1055029975.html) | 1.6 | 不明 | |
 | ソウルドリフト | [リンク](http://world-minecraft.com/archives/1058134983.html) | 1.9以上 | 対応 | |
+| Elytra Flight Challenge | [リンク](http://world-minecraft.com/archives/1054413825.html) | 1.9 | 対応 | |
