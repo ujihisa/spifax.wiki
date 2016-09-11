@@ -4,3 +4,4 @@
 | Witch Hunter Map | [リンク](http://minecraftsix.com/witch-hunter-map/) | 1.10 | 対応 | |
 | AnvilFall Map | [リンク](http://minecraftsix.com/anvilfall-map/) | 1.10 | 対応 | |
 | 桃色の家からの脱出 | [リンク](http://world-minecraft.com/archives/1059786330.html) | 1.10 | 対応 | |
+| 悲鳴の聞こえる祭壇 | [リンク](http://world-minecraft.com/archives/1060551958.html) | 1.10 | 対応？ | 人数: 推奨1人, 時間: 5時間以上 |
