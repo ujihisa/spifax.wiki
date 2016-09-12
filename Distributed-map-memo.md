@@ -14,7 +14,11 @@
 
 ## TheSecretOfPast Memo
 
+<http://lingr.com/room/mcujm/archives/2016/09/12#message-23581100>
+
 * ヒナソウ（白）　寛大な愛
 * レンゲソウ（紫）　私の幸福
 * ヒスイラン（水色）　願いを込めて
 * ポピー（赤）　思いやり
+
+![](https://i.gyazo.com/141a0e8faad7b84b72aa9d921f7ed504.png)
