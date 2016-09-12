@@ -11,3 +11,10 @@
 | Elytra Flight Challenge II | [リンク](http://world-minecraft.com/archives/1054470895.html) | 1.9 | 対応 | |
 | Elytra Flight Challenge III | [リンク](http://world-minecraft.com/archives/1054471422.html) | 1.9 | 対応 | |
 | TheSecretOfPast | [リンク](http://world-minecraft.com/archives/1060769814.html) | 1.10 | 対応 | 時間: 1〜3時間 |
+
+## TheSecretOfPast Memo
+
+* ヒナソウ（白）　寛大な愛
+* レンゲソウ（紫）　私の幸福
+* ヒスイラン（水色）　願いを込めて
+* ポピー（赤）　思いやり
