@@ -11,6 +11,7 @@
 | Elytra Flight Challenge II | [リンク](http://world-minecraft.com/archives/1054470895.html) | 1.9 | 対応 | |
 | Elytra Flight Challenge III | [リンク](http://world-minecraft.com/archives/1054471422.html) | 1.9 | 対応 | |
 | TheSecretOfPast | [リンク](http://world-minecraft.com/archives/1060769814.html) | 1.10 | 対応 | 時間: 1〜3時間 |
+| THE MAZE | [リンク](http://forum.minecraftuser.jp/viewtopic.php?f=10&t=30392) | 1.10 | 対応 | 人数: 推奨2〜3人<br>時間: 30分〜5時間 |
 
 ## TheSecretOfPast Memo
 
