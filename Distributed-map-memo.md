@@ -9,7 +9,7 @@
 | Elytra Flight Challenge III | [リンク](http://world-minecraft.com/archives/1054471422.html) | 1.9 | 対応 | |
 | THE MAZE | [リンク](http://forum.minecraftuser.jp/viewtopic.php?f=10&t=30392) | 1.10 | 対応 | 人数: 推奨2〜3人<br>時間: 30分〜5時間 |
 | 暇潰し用の大迷宮 | [リンク](http://world-minecraft.com/archives/1055029975.html) | 1.6 | 不明 | |
-| CLOSE CALL 2: A PEACEFUL ADVENTURE | [リンク](http://www.minecraftmaps.com/parkour-maps/close-call-2-a-peaceful-adventure) | 1.10 | 対応 ||
+| CLOSE CALL 2: | [リンク](http://www.minecraftmaps.com/parkour-maps/close-call-2-a-peaceful-adventure) | 1.10 | 対応 ||
 | 悲鳴の聞こえる祭壇 | [リンク](http://world-minecraft.com/archives/1060551958.html) | 1.10 | 対応？ | 人数: 推奨1人<br>時間: 5時間以上 |
 | 最後の教室 | [リンク](http://world-minecraft.com/archives/1059988302.html) | 1.9以上 | 対応 | 時間: 1時間以上 |
 | ソウルドリフト | [リンク](http://world-minecraft.com/archives/1058134983.html) | 1.9以上 | 対応 | |
@@ -24,3 +24,25 @@
 * ポピー（赤）　思いやり
 
 ![](https://i.gyazo.com/141a0e8faad7b84b72aa9d921f7ed504.png)
+
+## クリア後の一言感想
+
+* Witch Hunter Map
+    * 加里
+    * 1 year later...
+* AnvilFall Map
+    * 横ハシゴ・裏ハシゴ怖い
+* 桃色の家からの脱出
+    * 魚「ありがとう・・・」
+* TheSecretOfPast
+    * クレア
+    * 中二
+* Elytra Flight Challenge
+* Elytra Flight Challenge II
+    * 悪意
+* Elytra Flight Challenge III
+    * 良さ
+* THE MAZE
+    * これは絶対あとで動く -> ｳﾜｧｧｧｧｧｧｧ
+* 暇潰し用の大迷宮
+    * ガバ
