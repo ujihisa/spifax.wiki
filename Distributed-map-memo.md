@@ -29,7 +29,7 @@
 
 * Witch Hunter Map
     * 加里
-    * 1 year later...
+    * [1 year later...](https://i.gyazo.com/aab7b6b9705964e2972152326bc7449f.png)
 * AnvilFall Map
     * 横ハシゴ・裏ハシゴ怖い
 * 桃色の家からの脱出
