@@ -10,6 +10,7 @@
 | THE MAZE | [リンク](http://forum.minecraftuser.jp/viewtopic.php?f=10&t=30392) | 1.10 | 対応 | 人数: 推奨2〜3人<br>時間: 30分〜5時間 |
 | 暇潰し用の大迷宮 | [リンク](http://world-minecraft.com/archives/1055029975.html) | 1.6 | 不明 | |
 | CLOSE CALL 2: | [リンク](http://www.minecraftmaps.com/parkour-maps/close-call-2-a-peaceful-adventure) | 1.10 | 対応 ||
+| oakhold | [リンク](www.oakhold.com) | 1.10 | 見学用 |
 | 悲鳴の聞こえる祭壇 | [リンク](http://world-minecraft.com/archives/1060551958.html) | 1.10 | 対応？ | 人数: 推奨1人<br>時間: 5時間以上 |
 | 最後の教室 | [リンク](http://world-minecraft.com/archives/1059988302.html) | 1.9以上 | 対応 | 時間: 1時間以上 |
 | ソウルドリフト | [リンク](http://world-minecraft.com/archives/1058134983.html) | 1.9以上 | 対応 | |
@@ -46,3 +47,7 @@
     * これは絶対あとで動く -> ｳﾜｧｧｧｧｧｧｧ
 * 暇潰し用の大迷宮
     * ガバ
+* Close Call 2
+    * ひたすらつらさのみが続く
+* Oakhold
+    * skyrim
