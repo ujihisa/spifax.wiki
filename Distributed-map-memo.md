@@ -16,6 +16,7 @@
 | ソウルドリフト | [リンク](http://world-minecraft.com/archives/1058134983.html) | 1.9以上 | 対応 | |
 | Colona Island | [リンク](http://www.minecraftmaps.com/survival-maps/colona-island) | 1.9以上 | 対応 | サバイバルモード |
 | 最後の教室 | [リンク](http://world-minecraft.com/archives/1059988302.html) | 1.9以上 | 対応 | 時間: 1時間以上 |
+| Sad Panda Adventures | [リンク](http://www.minecraftmaps.com/pve-maps/sad-panda-adventures) | 1.10 | 対応 | 30-60min |
 | The fort of misleading<br>and despair | [リンク](http://forum.minecraftuser.jp/viewtopic.php?f=10&t=27496) | 1.8 | 不明 |
 | 悲鳴の聞こえる祭壇 | [リンク](http://world-minecraft.com/archives/1060551958.html) | 1.10 | 対応？ | 人数: 推奨1人<br>時間: 5時間以上 |
 | ASSASSIN OF STEVE 2 | [リンク](http://www.minecraftmaps.com/adventure-maps/assassin-of-steve-2-the-tribal-snouts) | 1.10 | 対応 | 11 - 14時間 |
