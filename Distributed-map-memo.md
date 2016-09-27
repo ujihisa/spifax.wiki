@@ -14,21 +14,11 @@
 | 奇妙な白い家 | [リンク](http://forum.minecraftuser.jp/viewtopic.php?f=10&t=32129) | 1.10 | 対応 | |
 | Get to Techniques | [リンク](http://forum.minecraftuser.jp/viewtopic.php?f=10&t=12595) | 1.7以上 | 不明 | |
 | ソウルドリフト | [リンク](http://world-minecraft.com/archives/1058134983.html) | 1.9以上 | 対応 | |
-| The fort of misleading<br>and despair | [リンク](http://forum.minecraftuser.jp/viewtopic.php?f=10&t=27496) | 1.8 | 不明 | | Colona Island | [リンク](http://www.minecraftmaps.com/survival-maps/colona-island) | | 対応 | サバイバルモード |
-| 悲鳴の聞こえる祭壇 | [リンク](http://world-minecraft.com/archives/1060551958.html) | 1.10 | 対応？ | 人数: 推奨1人<br>時間: 5時間以上 |
+| Colona Island | [リンク](http://www.minecraftmaps.com/survival-maps/colona-island) | 1.9以上 | 対応 | サバイバルモード |
 | 最後の教室 | [リンク](http://world-minecraft.com/archives/1059988302.html) | 1.9以上 | 対応 | 時間: 1時間以上 |
+| The fort of misleading<br>and despair | [リンク](http://forum.minecraftuser.jp/viewtopic.php?f=10&t=27496) | 1.8 | 不明 |
+| 悲鳴の聞こえる祭壇 | [リンク](http://world-minecraft.com/archives/1060551958.html) | 1.10 | 対応？ | 人数: 推奨1人<br>時間: 5時間以上 |
 | ASSASSIN OF STEVE 2 | [リンク](http://www.minecraftmaps.com/adventure-maps/assassin-of-steve-2-the-tribal-snouts) | 1.10 | 対応 | 11 - 14時間 |
-
-## TheSecretOfPast Memo
-
-<http://lingr.com/room/mcujm/archives/2016/09/12#message-23581100>
-
-* ヒナソウ（白）　寛大な愛
-* レンゲソウ（紫）　私の幸福
-* ヒスイラン（水色）　願いを込めて
-* ポピー（赤）　思いやり
-
-![](https://i.gyazo.com/141a0e8faad7b84b72aa9d921f7ed504.png)
 
 ## クリア後の一言感想
 
@@ -63,3 +53,18 @@
 * ソウルドリフト
     * 良すぎた
     * ダンジョン4のパズル難易度
+* Colona Island
+* 最後の教室
+
+---
+
+## TheSecretOfPast攻略メモ
+
+<http://lingr.com/room/mcujm/archives/2016/09/12#message-23581100>
+
+* ヒナソウ（白）　寛大な愛
+* レンゲソウ（紫）　私の幸福
+* ヒスイラン（水色）　願いを込めて
+* ポピー（赤）　思いやり
+
+![mozukusoba](https://i.gyazo.com/141a0e8faad7b84b72aa9d921f7ed504.png)
