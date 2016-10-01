@@ -55,6 +55,9 @@
     * 良すぎた
     * ダンジョン4のパズル難易度
 * Colona Island
+    * 金剣Matthew見つからない
+* Sad Panda Adventure
+    * ステージ4のフリーズ不便
 * 最後の教室
 
 ---
